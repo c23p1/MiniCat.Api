@@ -1,0 +1,25 @@
+{
+  "$schema": "http://json.schemastore.org/template",
+  "author": "c23p1",
+  "classifications": [ "Web", "ASP.NET" ],
+  "tags": {
+    "language": "C#",
+  },
+  "identity": "MiniCat.Api",
+  "name": "MiniCat Api Template",
+  "shortName": "minicat.api",
+  "sourceName": "Solution",
+  "preferNameDirectory": "true",
+  "sources": [
+    {
+      "modifiers": [
+        {
+          "exclude": [
+            "**/.git/**",
+            "**/.gitignore"
+          ]
+        }
+      ]
+    }
+  ]
+}
