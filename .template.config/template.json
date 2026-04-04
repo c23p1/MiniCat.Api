@@ -8,7 +8,7 @@
   "identity": "MiniCat.Api",
   "name": "MiniCat Api Template",
   "shortName": "minicat.api",
-  "sourceName": "Solution",
+  "sourceName": "SolutionName",
   "preferNameDirectory": "true",
   "sources": [
     {
